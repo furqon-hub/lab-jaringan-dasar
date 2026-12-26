@@ -53,3 +53,7 @@ Penyadapan hanya dilakukan pada lalu lintas komputer sendiri.
 ## Konsep yang dipelajari
 
 Subnetting (/16 sampai /28 dan /20), hash, salt, dan alasan memakai bcrypt atau Argon2 untuk menyimpan password.
+
+## Script penghitung login gagal
+`./cek.sh namafile` menghitung baris "failed" dan memberi peringatan jika ada 3 atau lebih.
+Script menolak berjalan jika file tidak ada, supaya tidak salah melaporkan "Aman".
